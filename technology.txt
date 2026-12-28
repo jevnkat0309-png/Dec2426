@@ -1,9 +1,1 @@
-<<<<<<< HEAD
 today practising with cherry pick.
-
-tomorrow
-
-day after tomorrow
-=======
-today practising with cherry pick.
->>>>>>> c9b1431cf357c55db8ad8f50e7aeae4f484663ca

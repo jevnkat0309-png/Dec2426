@@ -57,3 +57,10 @@ Transform your ideas into custom Lightning apps that extend CRM workflows direct
 - [Salesforce VS Code Extensions Documentation](https://developer.salesforce.com/tools/vscode/)
 
 hi techzy. are practicehi techzy. classes are practice
+
+<<<<<<< Updated upstream
+
+today git stash 
+=======
+//today stash
+>>>>>>> Stashed changes
