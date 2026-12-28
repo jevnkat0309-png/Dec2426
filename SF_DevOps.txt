@@ -1,3 +1,8 @@
 salesforce Devops 2.0
 
+<<<<<<< HEAD
 hi Techzy.
+today we are discusing on git operations in salesforce Devops
+=======
+hi Techzy.
+>>>>>>> 52865cd (new files added)
